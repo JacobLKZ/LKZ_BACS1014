@@ -1,0 +1,30 @@
+A Brief History of Humankind$Society$9780062416110$Harper Perennial$Yuval Noah Harari$-$40.00$0.0$1
+A Brief History of Time$Science$9780553380163$Bantam Books$Stephen Hawking$-$41.00$0.0$1
+Atomic Habits$Self-Help$9780735211292$Avery$James Clear$-$48.00$0.0$1
+Clean Code: A Handbook of Agile Software Craftmanship$Computing$9780132350884$Prentice Hall$Robert C. Martin$2nd$78.00$0.0$1
+Code Complete$Computing$9780735619678$Microsoft Press$Steve McConnell$2nd$42.00$0.0$1
+Computer Networks: A Systems Approach$Computing$9780123850591$Morgan Kaufmann$Larry L. Peterson$5th$65.00$0.0$1
+Designing Data-Intensive Applications$Computing$9781449373320$O'Reilly Media$Martin Kleppmann$-$90.00$0.0$1
+Gone Girl$Mystery$9780307588371$Crown Publishing Group$Gillian Flynn$-$42.00$0.0$1
+The Adventures of Tom Sawyer$Bildungsroman$9780451530936$Signet$Mark Twain$Reissue$29.00$0.0$1
+Homo Deus$Society$9781784703936$Vintage Books$Yuval Noah Harari$-$65.00$0.0$1
+How to Win Friends and Influence People$Self-Help$9780671027032$Pocket Books$Dale Carnegie$-$33.00$0.0$1
+Mindset: The New Psychology of Success$Self-Help$9780345472328$Ballantine Books$Carol S. Dweck$-$38.00$0.0$1
+The 7 Habits of Highly Effective People$Self-Help$9781982137274$Simon & Schuster Ltd$Stephen R. Covey$-$45.00$0.0$1
+The Adventures of Sherlock Holmes$Mystery$9780199536969$Oxford University Press$Arthur Conan Doyle$1st$25.00$0.0$1
+The C Programming Language$Computing$9780131103627$Prentice Hall$Brian W. Kernighan$2nd$88.00$0.0$1
+The Death and Life of Great American Cities$Society$9780679741954$Vintage$Jane Jacobs$-$35.00$0.0$1
+The Double Helix$Science$9780743216302$Simon & Schuster Ltd$James D. Watson$1st$29.00$0.0$1
+The Elegant Universe$Science$9780393338102$W. W. Norton & Company$Brian Greene$2nd$59.00$0.0$1
+The Gene: An Intimate History$Science$9781476733500$Scribner$Siddhartha Mukherjee$-$55.00$0.0$1
+The Girl on the Train$Fiction$9781594634024$Riverhead Books$Paula Hawkins$-$43.00$0.0$1
+The Girl with the Dragon Tattoo$Mystery$9780307949486$Vintage Crime$Stieg Larsson$-$37.00$0.0$1
+The Hound of the Baskervilles$Mystery$9780486282145$Dover Publications$Arthur Conan Doyle$-$20.00$0.0$1
+The Cook's Bible & The Dessert Bible Box Set$Cookbook$9780316260732$Little, Brown and Company$Christoper Kimball$Box$44.90$0.0$1
+The Origin of Species$Science$9780486450063$Dover Publications$Charles Darwin$-$38.00$0.0$1
+The Power of Now$Self-Help$9781577314806$New World Library$Eckhart Tolle$-$55.00$0.0$1
+The Reversal$Mystery$9780316069489$Grand Central Publishing$Michael Connely$2nd$42.00$0.0$1
+The Silent Patient$Pyschological Fiction$9781250301697$Celadon Books$Alex Michaelides$-$41.00$0.0$1
+The Adventures of Huckleberry Finn$Bildungsroman$9780375757372$Modern Library Inc$Mark Twain$-$32.90$0.0$1
+The Water Dancer$Historical Fiction$9780399590597$One World$Ta-Nehisi Coates$-$49.00$0.0$1
+To Kill a Mockingbird$Thriller$9780060935467$HarperCollins Publishers Ltd$Harper Lee$3rd$28.00$0.0$1
